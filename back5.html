@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>T-Bar Rows Exercise</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      color:#222;
+      line-height:1.7;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      width:100%;
+      height:60vh;
+      background:url('t-bar-row.jpg') center/cover no-repeat;
+      position:relative;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.6);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:55px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      max-width:750px;
+      margin:auto;
+      font-size:20px;
+    }
+
+    /* CONTAINER */
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:50px 0;
+    }
+
+    /* CARD */
+
+    .card{
+      background:white;
+      padding:35px;
+      border-radius:15px;
+      margin-bottom:35px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .card h2{
+      color:#ff6600;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .card p{
+      font-size:18px;
+      color:#444;
+      margin-bottom:15px;
+    }
+
+    /* BENEFITS */
+
+    .benefits{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:20px;
+    }
+
+    .benefit-box{
+      background:#fff4ec;
+      padding:25px;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .benefit-box:hover{
+      transform:translateY(-5px);
+    }
+
+    .benefit-box h3{
+      color:#ff6600;
+      margin-bottom:10px;
+    }
+
+    /* STEPS */
+
+    .step{
+      display:flex;
+      gap:20px;
+      margin-bottom:25px;
+      align-items:flex-start;
+    }
+
+    .step-number{
+      width:50px;
+      height:50px;
+      background:#ff6600;
+      color:white;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:22px;
+      font-weight:bold;
+      flex-shrink:0;
+    }
+
+    .step-content h3{
+      margin-bottom:10px;
+    }
+
+    /* TIPS */
+
+    .tips ul{
+      padding-left:20px;
+      margin-top:20px;
+    }
+
+    .tips li{
+      margin-bottom:15px;
+      font-size:18px;
+    }
+
+    /* TABLE */
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+    }
+
+    table th,
+    table td{
+      border:1px solid #ddd;
+      padding:15px;
+      text-align:left;
+    }
+
+    table th{
+      background:#ff6600;
+      color:white;
+    }
+
+    table tr:nth-child(even){
+      background:#f9f9f9;
+    }
+
+    /* CTA */
+
+    .cta{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+      border-radius:20px;
+    }
+
+    .cta h2{
+      font-size:40px;
+      margin-bottom:15px;
+    }
+
+    .cta p{
+      max-width:700px;
+      margin:auto;
+      margin-bottom:25px;
+      font-size:18px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#ff6600;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e65c00;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      .hero-content h1{
+        font-size:40px;
+      }
+
+      .hero-content p{
+        font-size:17px;
+      }
+
+      .card{
+        padding:25px;
+      }
+
+      .card h2{
+        font-size:28px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <h1>T-Bar Rows</h1>
+
+      <p>
+        Build a thicker, stronger back and improve pulling power
+        with the highly effective T-Bar Row exercise.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- MAIN CONTENT -->
+
+  <div class="container">
+
+    <!-- INTRO -->
+
+    <div class="card">
+
+      <h2>What are T-Bar Rows?</h2>
+
+      <p>
+        T-Bar Rows are a compound back exercise designed to build
+        back thickness, strength, and muscle definition. This movement
+        primarily targets the middle back while also engaging the lats,
+        traps, rear delts, biceps, and core muscles.
+      </p>
+
+      <p>
+        T-Bar Rows are popular in bodybuilding and strength training
+        because they allow heavier lifting while maintaining strong
+        muscle activation throughout the upper back.
+      </p>
+
+    </div>
+
+    <!-- BENEFITS -->
+
+    <div class="card">
+
+      <h2>Benefits of T-Bar Rows</h2>
+
+      <div class="benefits">
+
+        <div class="benefit-box">
+
+          <h3>Builds Back Thickness</h3>
+
+          <p>
+            Helps develop a dense and muscular upper and middle back.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Increases Pulling Strength</h3>
+
+          <p>
+            Improves upper-body strength and pulling performance.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Improves Posture</h3>
+
+          <p>
+            Strengthens postural muscles for better spinal support.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Engages Multiple Muscles</h3>
+
+          <p>
+            Activates the back, shoulders, arms, and core together.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- HOW TO PERFORM -->
+
+    <div class="card">
+
+      <h2>How to Perform T-Bar Rows</h2>
+
+      <div class="step">
+
+        <div class="step-number">1</div>
+
+        <div class="step-content">
+
+          <h3>Position Yourself</h3>
+
+          <p>
+            Stand with feet shoulder-width apart and place yourself over the T-bar machine.
+            Keep your knees slightly bent.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">2</div>
+
+        <div class="step-content">
+
+          <h3>Grip the Handle</h3>
+
+          <p>
+            Grab the handles firmly while keeping your chest lifted
+            and your back straight.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">3</div>
+
+        <div class="step-content">
+
+          <h3>Pull the Weight</h3>
+
+          <p>
+            Pull the weight toward your chest while squeezing your shoulder blades together.
+            Keep your elbows close to your body.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">4</div>
+
+        <div class="step-content">
+
+          <h3>Lower Slowly</h3>
+
+          <p>
+            Slowly lower the weight back to the starting position
+            with controlled movement.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- COMMON MISTAKES -->
+
+    <div class="card">
+
+      <h2>Common Mistakes to Avoid</h2>
+
+      <div class="tips">
+
+        <ul>
+
+          <li>Avoid rounding your lower back.</li>
+
+          <li>Do not jerk the weight using momentum.</li>
+
+          <li>Keep your chest up during the exercise.</li>
+
+          <li>Avoid lifting weights that are too heavy.</li>
+
+          <li>Focus on slow and controlled repetitions.</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- TARGET MUSCLES -->
+
+    <div class="card">
+
+      <h2>Muscles Targeted</h2>
+
+      <p>
+        T-Bar Rows mainly target:
+      </p>
+
+      <div class="tips">
+
+        <ul>
+
+          <li>Latissimus Dorsi (Lats)</li>
+
+          <li>Rhomboids</li>
+
+          <li>Trapezius (Traps)</li>
+
+          <li>Rear Deltoids</li>
+
+          <li>Biceps</li>
+
+          <li>Core Muscles</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- WORKOUT TABLE -->
+
+    <div class="card">
+
+      <h2>Recommended Sets & Repetitions</h2>
+
+      <table>
+
+        <tr>
+          <th>Fitness Level</th>
+          <th>Sets</th>
+          <th>Repetitions</th>
+        </tr>
+
+        <tr>
+          <td>Beginner</td>
+          <td>3</td>
+          <td>8-10</td>
+        </tr>
+
+        <tr>
+          <td>Intermediate</td>
+          <td>4</td>
+          <td>10-12</td>
+        </tr>
+
+        <tr>
+          <td>Advanced</td>
+          <td>5</td>
+          <td>12-15</td>
+        </tr>
+
+      </table>
+
+    </div>
+
+    <!-- CTA -->
+
+    <div class="cta">
+
+      <h2>Build a Stronger Back Today</h2>
+
+      <p>
+        Add T-Bar Rows to your training routine and develop
+        a thicker, stronger, and more powerful upper body.
+      </p>
+
+      <a href="C:\Users\DELL\Downloads\t bar rows.mp4" class="btn">Start Workout</a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

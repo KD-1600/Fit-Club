@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EZ Bar Tricep Extension</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      color:#222;
+      line-height:1.7;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      width:100%;
+      height:60vh;
+      background:url('ez-bar-tricep-extension.jpg') center/cover no-repeat;
+      position:relative;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.6);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:55px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      max-width:750px;
+      margin:auto;
+      font-size:20px;
+    }
+
+    /* CONTAINER */
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:50px 0;
+    }
+
+    /* CARD */
+
+    .card{
+      background:white;
+      padding:35px;
+      border-radius:15px;
+      margin-bottom:35px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .card h2{
+      color:#ff6600;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .card p{
+      font-size:18px;
+      color:#444;
+      margin-bottom:15px;
+    }
+
+    /* BENEFITS */
+
+    .benefits{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:20px;
+    }
+
+    .benefit-box{
+      background:#fff4ec;
+      padding:25px;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .benefit-box:hover{
+      transform:translateY(-5px);
+    }
+
+    .benefit-box h3{
+      color:#ff6600;
+      margin-bottom:10px;
+    }
+
+    /* STEPS */
+
+    .step{
+      display:flex;
+      gap:20px;
+      margin-bottom:25px;
+      align-items:flex-start;
+    }
+
+    .step-number{
+      width:50px;
+      height:50px;
+      background:#ff6600;
+      color:white;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:22px;
+      font-weight:bold;
+      flex-shrink:0;
+    }
+
+    .step-content h3{
+      margin-bottom:10px;
+    }
+
+    /* TIPS */
+
+    .tips ul{
+      padding-left:20px;
+      margin-top:20px;
+    }
+
+    .tips li{
+      margin-bottom:15px;
+      font-size:18px;
+    }
+
+    /* TABLE */
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+    }
+
+    table th,
+    table td{
+      border:1px solid #ddd;
+      padding:15px;
+      text-align:left;
+    }
+
+    table th{
+      background:#ff6600;
+      color:white;
+    }
+
+    table tr:nth-child(even){
+      background:#f9f9f9;
+    }
+
+    /* CTA */
+
+    .cta{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+      border-radius:20px;
+    }
+
+    .cta h2{
+      font-size:40px;
+      margin-bottom:15px;
+    }
+
+    .cta p{
+      max-width:700px;
+      margin:auto;
+      margin-bottom:25px;
+      font-size:18px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#ff6600;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e65c00;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      .hero-content h1{
+        font-size:40px;
+      }
+
+      .hero-content p{
+        font-size:17px;
+      }
+
+      .card{
+        padding:25px;
+      }
+
+      .card h2{
+        font-size:28px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <h1>EZ Bar Tricep Extension</h1>
+
+      <p>
+        Build stronger, bigger, and more defined triceps with the
+        highly effective EZ Bar Tricep Extension exercise.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- MAIN CONTENT -->
+
+  <div class="container">
+
+    <!-- INTRO -->
+
+    <div class="card">
+
+      <h2>What is an EZ Bar Tricep Extension?</h2>
+
+      <p>
+        The EZ Bar Tricep Extension is a popular isolation exercise
+        designed to target the tricep muscles. It is commonly performed
+        lying on a bench or standing overhead using an EZ curl bar.
+      </p>
+
+      <p>
+        The angled grip of the EZ bar reduces wrist strain and provides
+        a more comfortable hand position while maximizing tricep activation.
+        This exercise is excellent for improving arm size, strength,
+        and muscle definition.
+      </p>
+
+    </div>
+
+    <!-- BENEFITS -->
+
+    <div class="card">
+
+      <h2>Benefits of EZ Bar Tricep Extensions</h2>
+
+      <div class="benefits">
+
+        <div class="benefit-box">
+
+          <h3>Builds Bigger Triceps</h3>
+
+          <p>
+            Helps increase tricep size and overall arm development.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Improves Arm Strength</h3>
+
+          <p>
+            Strengthens pushing muscles for better workout performance.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Reduces Wrist Stress</h3>
+
+          <p>
+            The EZ bar design provides a more natural and comfortable grip.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Enhances Muscle Definition</h3>
+
+          <p>
+            Helps create more defined and sculpted upper arms.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- HOW TO PERFORM -->
+
+    <div class="card">
+
+      <h2>How to Perform EZ Bar Tricep Extensions</h2>
+
+      <div class="step">
+
+        <div class="step-number">1</div>
+
+        <div class="step-content">
+
+          <h3>Grip the EZ Bar</h3>
+
+          <p>
+            Hold the EZ bar using a comfortable overhand grip
+            on the angled sections of the bar.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">2</div>
+
+        <div class="step-content">
+
+          <h3>Position Your Arms</h3>
+
+          <p>
+            Extend your arms above your chest or head while
+            keeping your elbows close together.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">3</div>
+
+        <div class="step-content">
+
+          <h3>Lower the Bar</h3>
+
+          <p>
+            Slowly bend your elbows and lower the bar toward
+            your forehead or behind your head in a controlled motion.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">4</div>
+
+        <div class="step-content">
+
+          <h3>Extend Back Up</h3>
+
+          <p>
+            Push the bar back upward by extending your elbows
+            and squeezing your triceps at the top.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- COMMON MISTAKES -->
+
+    <div class="card">
+
+      <h2>Common Mistakes to Avoid</h2>
+
+      <div class="tips">
+
+        <ul>
+
+          <li>Avoid flaring your elbows outward excessively.</li>
+
+          <li>Do not use momentum to lift the weight.</li>
+
+          <li>Keep the movement slow and controlled.</li>
+
+          <li>Avoid lifting weights that are too heavy.</li>
+
+          <li>Maintain proper elbow positioning throughout the exercise.</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- TARGET MUSCLES -->
+
+    <div class="card">
+
+      <h2>Muscles Targeted</h2>
+
+      <p>
+        EZ Bar Tricep Extensions mainly target:
+      </p>
+
+      <div class="tips">
+
+        <ul>
+
+          <li>Triceps Brachii</li>
+
+          <li>Long Head of the Triceps</li>
+
+          <li>Lateral Head of the Triceps</li>
+
+          <li>Medial Head of the Triceps</li>
+
+          <li>Forearm Stabilizers</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- WORKOUT TABLE -->
+
+    <div class="card">
+
+      <h2>Recommended Sets & Repetitions</h2>
+
+      <table>
+
+        <tr>
+          <th>Fitness Level</th>
+          <th>Sets</th>
+          <th>Repetitions</th>
+        </tr>
+
+        <tr>
+          <td>Beginner</td>
+          <td>3</td>
+          <td>10-12</td>
+        </tr>
+
+        <tr>
+          <td>Intermediate</td>
+          <td>4</td>
+          <td>12-15</td>
+        </tr>
+
+        <tr>
+          <td>Advanced</td>
+          <td>5</td>
+          <td>15-20</td>
+        </tr>
+
+      </table>
+
+    </div>
+
+    <!-- CTA -->
+
+    <div class="cta">
+
+      <h2>Build Stronger Triceps Today</h2>
+
+      <p>
+        Add EZ Bar Tricep Extensions to your training routine and
+        develop bigger, stronger, and more defined arms.
+      </p>
+
+      <a href="C:\Users\DELL\Downloads\ez bar tricep extension.mp4" class="btn">Start Workout</a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Plate Front Raise</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      color:#222;
+      line-height:1.7;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      width:100%;
+      height:60vh;
+      background:url('plate-front-raise.jpg') center/cover no-repeat;
+      position:relative;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.6);
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:55px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      max-width:750px;
+      margin:auto;
+      font-size:20px;
+    }
+
+    /* CONTAINER */
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:50px 0;
+    }
+
+    /* CARD */
+
+    .card{
+      background:white;
+      padding:35px;
+      border-radius:15px;
+      margin-bottom:35px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .card h2{
+      color:#ff6600;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .card p{
+      font-size:18px;
+      color:#444;
+      margin-bottom:15px;
+    }
+
+    /* BENEFITS */
+
+    .benefits{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      margin-top:20px;
+    }
+
+    .benefit-box{
+      background:#fff4ec;
+      padding:25px;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .benefit-box:hover{
+      transform:translateY(-5px);
+    }
+
+    .benefit-box h3{
+      color:#ff6600;
+      margin-bottom:10px;
+    }
+
+    /* STEPS */
+
+    .step{
+      display:flex;
+      gap:20px;
+      margin-bottom:25px;
+      align-items:flex-start;
+    }
+
+    .step-number{
+      width:50px;
+      height:50px;
+      background:#ff6600;
+      color:white;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:22px;
+      font-weight:bold;
+      flex-shrink:0;
+    }
+
+    .step-content h3{
+      margin-bottom:10px;
+    }
+
+    /* TIPS */
+
+    .tips ul{
+      padding-left:20px;
+      margin-top:20px;
+    }
+
+    .tips li{
+      margin-bottom:15px;
+      font-size:18px;
+    }
+
+    /* TABLE */
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+    }
+
+    table th,
+    table td{
+      border:1px solid #ddd;
+      padding:15px;
+      text-align:left;
+    }
+
+    table th{
+      background:#ff6600;
+      color:white;
+    }
+
+    table tr:nth-child(even){
+      background:#f9f9f9;
+    }
+
+    /* CTA */
+
+    .cta{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+      border-radius:20px;
+    }
+
+    .cta h2{
+      font-size:40px;
+      margin-bottom:15px;
+    }
+
+    .cta p{
+      max-width:700px;
+      margin:auto;
+      margin-bottom:25px;
+      font-size:18px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#ff6600;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e65c00;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      .hero-content h1{
+        font-size:40px;
+      }
+
+      .hero-content p{
+        font-size:17px;
+      }
+
+      .card{
+        padding:25px;
+      }
+
+      .card h2{
+        font-size:28px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <h1>Plate Front Raise</h1>
+
+      <p>
+        Build stronger front shoulders and improve upper-body definition
+        with the effective Plate Front Raise exercise.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- MAIN CONTENT -->
+
+  <div class="container">
+
+    <!-- INTRO -->
+
+    <div class="card">
+
+      <h2>What is a Plate Front Raise?</h2>
+
+      <p>
+        The Plate Front Raise is an isolation shoulder exercise
+        that primarily targets the anterior deltoids (front shoulders).
+        It is performed by lifting a weight plate
+        from waist level to shoulder height in front of the body.
+      </p>
+
+      <p>
+        This exercise is excellent for improving shoulder strength,
+        upper-body stability, and overall shoulder appearance.
+      </p>
+
+    </div>
+
+    <!-- BENEFITS -->
+
+    <div class="card">
+
+      <h2>Benefits of Plate Front Raises</h2>
+
+      <div class="benefits">
+
+        <div class="benefit-box">
+
+          <h3>Builds Front Shoulder Strength</h3>
+
+          <p>
+            Directly targets the anterior deltoid muscles.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Improves Shoulder Definition</h3>
+
+          <p>
+            Helps create more visible and sculpted shoulders.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Enhances Upper-Body Stability</h3>
+
+          <p>
+            Strengthens shoulder stabilizer muscles and control.
+          </p>
+
+        </div>
+
+        <div class="benefit-box">
+
+          <h3>Simple & Effective</h3>
+
+          <p>
+            Requires minimal equipment while delivering excellent results.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- HOW TO PERFORM -->
+
+    <div class="card">
+
+      <h2>How to Perform Plate Front Raises</h2>
+
+      <div class="step">
+
+        <div class="step-number">1</div>
+
+        <div class="step-content">
+
+          <h3>Hold the Weight Plate</h3>
+
+          <p>
+            Stand upright while holding a weight plate
+            with both hands in front of your thighs.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">2</div>
+
+        <div class="step-content">
+
+          <h3>Maintain Proper Posture</h3>
+
+          <p>
+            Keep your chest up, core engaged,
+            and shoulders relaxed throughout the exercise.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">3</div>
+
+        <div class="step-content">
+
+          <h3>Raise the Plate</h3>
+
+          <p>
+            Lift the plate upward in front of your body
+            until it reaches shoulder height.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+
+        <div class="step-number">4</div>
+
+        <div class="step-content">
+
+          <h3>Lower Slowly</h3>
+
+          <p>
+            Slowly bring the plate back down
+            while maintaining full control of the movement.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- COMMON MISTAKES -->
+
+    <div class="card">
+
+      <h2>Common Mistakes to Avoid</h2>
+
+      <div class="tips">
+
+        <ul>
+
+          <li>Avoid swinging the weight plate with momentum.</li>
+
+          <li>Do not lift the plate above shoulder height excessively.</li>
+
+          <li>Keep your back straight throughout the movement.</li>
+
+          <li>Avoid using weights that are too heavy.</li>
+
+          <li>Maintain controlled and smooth repetitions.</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- TARGET MUSCLES -->
+
+    <div class="card">
+
+      <h2>Muscles Targeted</h2>
+
+      <p>
+        Plate Front Raises mainly target:
+      </p>
+
+      <div class="tips">
+
+        <ul>
+
+          <li>Anterior Deltoids (Front Shoulders)</li>
+
+          <li>Upper Chest Stabilizers</li>
+
+          <li>Trapezius Muscles</li>
+
+          <li>Core Stabilizer Muscles</li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- WORKOUT TABLE -->
+
+    <div class="card">
+
+      <h2>Recommended Sets & Repetitions</h2>
+
+      <table>
+
+        <tr>
+          <th>Fitness Level</th>
+          <th>Sets</th>
+          <th>Repetitions</th>
+        </tr>
+
+        <tr>
+          <td>Beginner</td>
+          <td>3</td>
+          <td>10-12</td>
+        </tr>
+
+        <tr>
+          <td>Intermediate</td>
+          <td>4</td>
+          <td>12-15</td>
+        </tr>
+
+        <tr>
+          <td>Advanced</td>
+          <td>5</td>
+          <td>15-20</td>
+        </tr>
+
+      </table>
+
+    </div>
+
+    <!-- CTA -->
+
+    <div class="cta">
+
+      <h2>Build Stronger Front Shoulders Today</h2>
+
+      <p>
+        Add Plate Front Raises to your workout routine
+        and develop stronger, more defined front deltoid muscles.
+      </p>
+
+      <a href="C:\Users\DELL\Downloads\PLATE FRONT RAISE.mp4" class="btn">Start Workout</a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
